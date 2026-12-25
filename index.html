@@ -316,7 +316,7 @@ function simDraw(){
     }
   } else {
     hand.push(c); over=true;
-    simLog(`<span class="ok">Safe!</span> You drew a <strong>${CARDS[c].n}</strong> and add it to your hand. Your turn is over — play passes to the left.`);
+    simLog(`<span class="ok">Safe!</span> You drew ${c==="attack"?"an":"a"} <strong>${CARDS[c].n}</strong> and add it to your hand. Your turn is over — play passes to the left.`);
   }
   render();
 }
