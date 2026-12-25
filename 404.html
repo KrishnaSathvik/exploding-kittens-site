@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found | Exploding Kittens Rules</title>
+<meta name="description" content="That page does not exist.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#D63031">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header class="site-header" id="siteHeader">
+<div class="header-inner">
+<a class="brand" href="/"><img src="/favicon.svg" width="32" height="32" alt=""><span>Exploding Kittens</span></a>
+<nav class="topnav" id="topnav" aria-label="Page sections">
+<a href="/#overview">Overview</a><a href="/#setup">Setup</a><a href="/#cards">Cards</a><a href="/#turns">How to Play</a><a href="/#try">Try It</a><a href="/#combos">Combos</a><a href="/#faq">FAQ</a><a href="/#tips">Tips</a>
+</nav>
+<a class="header-cta" href="/cheatsheet">Cheat sheet</a>
+<button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="topnav" aria-label="Open menu">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</header>
+
+<main class="lost">
+<svg viewBox="0 0 200 200" aria-hidden="true">
+<circle cx="100" cy="118" r="62" fill="#2d3436"/>
+<circle cx="84" cy="102" r="20" fill="#fff" opacity=".08"/>
+<path d="M58 78L50 34l30 24zM142 78l8-44-30 24z" fill="#2d3436"/>
+<path d="M60 72l-4-26 18 15zM140 72l4-26-18 15z" fill="#D63031" opacity=".85"/>
+<circle cx="80" cy="108" r="11" fill="#fff"/><circle cx="120" cy="108" r="11" fill="#fff"/>
+<circle cx="82" cy="109" r="5.5" fill="#111"/><circle cx="122" cy="109" r="5.5" fill="#111"/>
+<circle cx="84" cy="106" r="2" fill="#fff"/><circle cx="124" cy="106" r="2" fill="#fff"/>
+<path d="M95 124h10l-5 5z" fill="#D63031"/>
+<path d="M90 131q5 5 10 0q5 5 10 0" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+<path d="M48 118H22M48 126H24M152 118h26M152 126h24" stroke="#636e72" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M104 56q4-18 14-24" fill="none" stroke="#B8860B" stroke-width="5" stroke-linecap="round"/>
+<circle cx="120" cy="30" r="8" fill="#FDCB6E"><animate attributeName="r" values="7;10;7" dur=".7s" repeatCount="indefinite"/></circle>
+<circle cx="120" cy="30" r="3.5" fill="#fff"/>
+</svg>
+<h1>This page blew up</h1>
+<p>The link is old or mistyped. The rules are still in one piece.</p>
+<div class="btn-row"><a class="btn btn-draw" href="/">Go to the rules</a></div>
+</main>
+
+<footer class="footer">
+<p>Exploding Kittens™ is a trademark of Exploding Kittens LLC. This is a fan-made interactive rules guide.</p>
+</footer>
+
+<script>
+const header=document.getElementById('siteHeader');
+const menuToggle=document.getElementById('menuToggle');
+function closeMenu(){
+  header.classList.remove('is-open');
+  menuToggle.setAttribute('aria-expanded','false');
+  menuToggle.setAttribute('aria-label','Open menu');
+}
+menuToggle.addEventListener('click',()=>{
+  const open=header.classList.toggle('is-open');
+  menuToggle.setAttribute('aria-expanded',open?'true':'false');
+  menuToggle.setAttribute('aria-label',open?'Close menu':'Open menu');
+});
+document.querySelectorAll('.topnav a').forEach(a=>a.addEventListener('click',closeMenu));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+</script>
+</body>
+</html>

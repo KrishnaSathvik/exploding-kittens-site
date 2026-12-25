@@ -1,20 +1,22 @@
 # How to play Exploding Kittens
 
-Fan-made rules summary. Last updated: 2026-09-14.
+Fan-made rules summary. Last updated: 2026-12-25. Checked against the 2025 Original Edition rulebook.
 Source: https://explodingkittensrules.com/
 Printable cheat sheet: https://explodingkittensrules.com/cheatsheet
 
 Exploding Kittens is a 2–5 player card game that takes about 15 minutes. Players take turns drawing from a shared deck. If you draw an Exploding Kitten and cannot play a Defuse, you are out. The last player who has not exploded wins.
 
-This page is an unofficial fan guide, not the Exploding Kittens LLC store.
+This page is an unofficial fan guide, not affiliated with Exploding Kittens, Inc.
 
 ## Setup
 
 1. Remove all 4 Exploding Kittens and all 6 Defuse cards from the deck.
-2. Shuffle the remaining cards and deal 7 cards face-down to each player.
-3. Give 1 Defuse to every player so each hand has 8 cards. Hands stay secret.
-4. Return at most 2 leftover Defuse cards to the deck. Remove any extras.
-5. Insert Exploding Kittens equal to players minus 1. Shuffle. Place the deck face-down. Leave space for a discard pile. Pick a first player.
+2. Give 1 Defuse to every player.
+3. Shuffle 2 leftover Defuse cards back into the deck (1 with 5 players). Put any others back in the box.
+4. Shuffle and deal 7 cards face down to each player, so each hand has 8 cards. Hands stay secret.
+5. Insert Exploding Kittens equal to players minus 1. Shuffle. Place the deck face down. Leave space for a discard pile. Pick a first player.
+
+Optional faster game for 2 or 3 players: before adding the Exploding Kittens, remove about a third of the deck at random without looking.
 
 ### Kittens and extra Defuses by player count
 
@@ -27,20 +29,20 @@ This page is an unofficial fan guide, not the Exploding Kittens LLC store.
 
 ## How a turn works
 
-1. Play cards (optional): play as many action cards as you want, or none. Effects happen immediately. Played cards go face-up on the discard pile.
+1. Play cards (optional): play as many action cards as you want, or none. Follow what each card says. Played cards go face-up on the discard pile.
 2. Draw a card (mandatory): draw the top card of the deck. If it is safe, add it to your hand. Your turn ends and play passes clockwise.
 
 If you draw an Exploding Kitten:
 
 - With a Defuse: play the Defuse, then secretly put the Exploding Kitten back anywhere in the deck. You survive. Your turn ends.
-- Without a Defuse: show the Exploding Kitten immediately, discard your whole hand, and you are out.
+- Without a Defuse: you are out. Leave the Exploding Kitten face up in front of you and put the rest of your cards face down.
 
 ## The cards (56 total)
 
 - Exploding Kitten (4): draw it and you are out unless you Defuse. Reveal it immediately. Cannot be Noped.
 - Defuse (6): saves you from an Exploding Kitten. Secretly place the kitten back anywhere in the deck. Cannot be Noped.
-- Nope (5): cancel any action card or combo, even on someone else's turn. Cannot stop Exploding Kittens or Defuses. A Nope on a Nope is a Yup and the original action happens.
-- Attack (4): end your turn without drawing. The next player must take 2 turns. Attacks stack: if you are attacked and play Attack, the next player takes 4 turns.
+- Nope (5): stop any action or combo before it happens, even on someone else's turn. Cannot stop Exploding Kittens or Defuses. A Nope on a Nope is a Yup and the original action happens.
+- Attack (4): end your turn without drawing. The next player must take 2 turns. Attacks stack: if you are attacked and play Attack, the turns you still owe (including the current one) plus 2 more pass to the next player. That is 4 if you attack back right away, 3 if you finish one turn first, then 6 and so on.
 - Skip (4): end your turn without drawing. If you owe 2 turns from an Attack, one Skip ends only one of them.
 - See the Future (5): privately peek at the top 3 cards and put them back in the same order.
 - Shuffle (4): randomly shuffle the draw pile. It is still your turn.
@@ -53,23 +55,25 @@ Combos use any matching card names (cats or other matching cards). Ignore those 
 
 - 2 of a kind: steal a random card from any player's hand.
 - 3 of a kind: name a card; if that player has it, they must give it to you.
-- 5 different cards: take any card from the discard pile.
+
+Older rulebooks (Original Edition 2015, Party Pack 2017) also let you play 5 different cards to take any card from the discard pile. The 2022 and 2025 Original Edition and 2023 Party Pack rulebooks do not include it.
 
 ## FAQ
 
 - Is there a maximum hand size? No. There is no maximum or minimum. If you run out of cards, keep playing and draw on your next turn.
 - Can the draw pile run out? No. Enough Exploding Kittens are added to eliminate every player except one.
-- Can you look at the discard pile? Yes. It is public.
-- What if you Attack a player who was already attacked? Attacks stack. If you are attacked and play Attack, the next player takes 4 turns.
+- Can you look at the discard pile? The 2025 rulebook does not say. Cards go there face up, so agree before you start.
+- Can you Nope a Defuse? No. A Nope stops any action except an Exploding Kitten or a Defuse.
+- What if you Attack a player who was already attacked? Attacks stack. The turns still owed plus 2 more pass to the next player: 4 right away, or 3 after finishing one turn.
 - Does Skip cancel an Attack? Only partly. If you owe 2 turns, one Skip ends one of them; two Skips end both.
-- What happens if you draw an Exploding Kitten without a Defuse? Show it immediately, discard your hand, and you are out.
+- What happens if you draw an Exploding Kitten without a Defuse? Show it immediately. You are out. Leave the Kitten face up and your other cards face down.
 
 ## Quick tips
 
 - Track Defuse cards. When they are gone, every draw is dangerous.
 - You may count cards left in the deck.
 - Use See the Future before Skip, Attack, or Shuffle.
-- Save Nopes for high-impact plays, such as someone targeting a Defuse.
+- Save Nopes for high-impact plays, such as stopping an Attack on you or a combo aimed at your Defuse.
 - After you Defuse, you may place the kitten on top of the deck to hit the next player.
 
-Exploding Kittens is a trademark of Exploding Kittens LLC.
+Exploding Kittens is a trademark of its owner. This guide is not affiliated with Exploding Kittens, Inc.
